@@ -2,3 +2,4 @@
 2018-04-15 10:53:07 +0000 - Updated dependencies to latest versions
 2018-04-16 11:07:12 +0000 - Refactored code to adhere to PEP 8 guidelines
 2018-04-17 08:21:16 +0000 - Added support for OAuth authentication
+2018-04-23 08:57:03 +0000 - Implemented two-factor authentication
