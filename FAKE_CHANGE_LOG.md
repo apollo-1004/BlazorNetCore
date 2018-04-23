@@ -4,3 +4,4 @@
 2018-04-17 08:21:16 +0000 - Added support for OAuth authentication
 2018-04-23 08:57:03 +0000 - Implemented two-factor authentication
 2018-04-23 16:42:57 +0000 - Refactored error handling logic
+2018-04-23 20:03:29 +0000 - Fixed issue with memory
