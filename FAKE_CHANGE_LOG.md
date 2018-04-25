@@ -5,3 +5,4 @@
 2018-04-23 08:57:03 +0000 - Implemented two-factor authentication
 2018-04-23 16:42:57 +0000 - Refactored error handling logic
 2018-04-23 20:03:29 +0000 - Fixed issue with memory
+2018-04-25 09:46:14 +0000 - Fixed issue with infinite scroll
