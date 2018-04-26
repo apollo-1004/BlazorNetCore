@@ -9,3 +9,4 @@
 2018-04-25 08:53:50 +0000 - Added support for dark mode
 2018-04-25 20:42:01 +0000 - Fixed issue with file permissions
 2018-04-25 20:15:05 +0000 - Fixed issue with data validation
+2018-04-26 10:42:16 +0000 - Added support for internationalization
