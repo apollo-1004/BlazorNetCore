@@ -13,3 +13,4 @@
 2018-04-26 09:54:10 +0000 - Resolved performance bottleneck in database queries
 2018-04-27 20:53:33 +0000 - Added support for OAuth authentication
 2018-04-27 09:42:51 +0000 - Fixed issue with CSRF protection
+2018-04-27 16:29:13 +0000 - Optimized performance of sorting algorithm
