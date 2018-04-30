@@ -15,3 +15,4 @@
 2018-04-27 09:42:51 +0000 - Fixed issue with CSRF protection
 2018-04-27 16:29:13 +0000 - Optimized performance of sorting algorithm
 2018-04-27 14:32:05 +0000 - Implemented caching for improved performance
+2018-04-30 19:09:45 +0000 - Updated documentation with examples
