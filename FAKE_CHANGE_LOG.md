@@ -24,3 +24,4 @@
 2018-05-14 12:20:14 +0000 - Fixed typos in comments
 2018-05-14 08:06:28 +0000 - Fixed broken integration tests
 2018-05-14 17:40:19 +0000 - Fixed broken integration tests
+2018-05-14 11:45:14 +0000 - Updated configuration settings
