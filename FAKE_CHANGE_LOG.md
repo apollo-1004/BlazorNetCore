@@ -27,3 +27,4 @@
 2018-05-14 11:45:14 +0000 - Updated configuration settings
 2018-05-19 11:52:36 +0000 - Implemented new UI design
 2018-05-19 20:23:00 +0000 - Fixed bug in user session management
+2018-05-19 10:55:25 +0000 - Implemented password hashing for user authentication
