@@ -31,3 +31,4 @@
 2018-05-21 15:09:05 +0000 - Added logging for debugging purposes
 2018-05-21 20:49:12 +0000 - Implemented two-factor authentication
 2018-05-21 16:30:50 +0000 - Implemented password hashing for user authentication
+2018-05-22 13:51:09 +0000 - Added support for geolocation
