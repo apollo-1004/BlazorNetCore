@@ -32,3 +32,4 @@
 2018-05-21 20:49:12 +0000 - Implemented two-factor authentication
 2018-05-21 16:30:50 +0000 - Implemented password hashing for user authentication
 2018-05-22 13:51:09 +0000 - Added support for geolocation
+2018-05-22 19:20:29 +0000 - Updated error messages for clarity
