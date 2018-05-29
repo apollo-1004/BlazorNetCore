@@ -39,3 +39,4 @@
 2018-05-27 09:41:01 +0000 - Fixed typos in comments
 2018-05-27 11:54:54 +0000 - Refactored database queries
 2018-05-28 11:07:37 +0000 - Fixed memory leak issue
+2018-05-29 20:31:38 +0000 - Added support for error reporting
