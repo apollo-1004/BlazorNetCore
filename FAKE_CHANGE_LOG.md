@@ -42,3 +42,4 @@
 2018-05-29 20:31:38 +0000 - Added support for error reporting
 2018-06-01 19:34:45 +0000 - Refactored code for better code organization
 2018-06-03 11:06:52 +0000 - Added support for internationalization
+2018-06-03 19:28:06 +0000 - Fixed broken integration tests
