@@ -45,3 +45,4 @@
 2018-06-03 19:28:06 +0000 - Fixed broken integration tests
 2018-06-04 17:31:59 +0000 - Fixed security vulnerability
 2018-06-04 12:01:08 +0000 - Refactored database queries
+2018-06-05 20:56:42 +0000 - Fixed bug in user session management
