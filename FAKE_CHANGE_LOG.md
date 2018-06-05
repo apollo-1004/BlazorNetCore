@@ -48,3 +48,4 @@
 2018-06-05 20:56:42 +0000 - Fixed bug in user session management
 2018-06-05 19:46:08 +0000 - Added error handling for edge case
 2018-06-05 10:51:59 +0000 - Fixed issue with file downloads
+2018-06-05 10:11:19 +0000 - Implemented new UI design
