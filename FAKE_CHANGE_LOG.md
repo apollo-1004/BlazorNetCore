@@ -52,3 +52,4 @@
 2018-06-06 19:49:26 +0000 - Removed deprecated code
 2018-06-06 09:59:31 +0000 - Fixed issue with timezone conversion
 2018-06-06 13:52:41 +0000 - Refactored JavaScript code for better modularity
+2018-06-09 11:22:06 +0000 - Added support for internationalization
