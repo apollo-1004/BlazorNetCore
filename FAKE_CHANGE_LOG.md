@@ -54,3 +54,4 @@
 2018-06-06 13:52:41 +0000 - Refactored JavaScript code for better modularity
 2018-06-09 11:22:06 +0000 - Added support for internationalization
 2018-06-17 14:23:31 +0000 - Fixed issue with data validation
+2018-06-17 14:18:43 +0000 - Fixed issue with infinite loop in algorithm
