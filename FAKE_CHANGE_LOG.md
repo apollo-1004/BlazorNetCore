@@ -60,3 +60,4 @@
 2018-06-20 19:02:54 +0000 - Fixed broken integration tests
 2018-06-23 18:10:27 +0000 - Added logging for debugging purposes
 2018-06-23 12:10:49 +0000 - Fixed issue with infinite scroll
+2018-06-23 16:52:29 +0000 - Fixed broken integration tests
