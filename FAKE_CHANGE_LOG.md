@@ -58,3 +58,4 @@
 2018-06-17 13:00:53 +0000 - Fixed issue with file permissions
 2018-06-17 19:27:54 +0000 - Refactored code for better code organization
 2018-06-20 19:02:54 +0000 - Fixed broken integration tests
+2018-06-23 18:10:27 +0000 - Added logging for debugging purposes
