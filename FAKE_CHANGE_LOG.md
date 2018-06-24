@@ -62,3 +62,4 @@
 2018-06-23 12:10:49 +0000 - Fixed issue with infinite scroll
 2018-06-23 16:52:29 +0000 - Fixed broken integration tests
 2018-06-24 15:18:09 +0000 - Added logging for debugging purposes
+2018-06-24 13:58:46 +0000 - Fixed memory leak issue
