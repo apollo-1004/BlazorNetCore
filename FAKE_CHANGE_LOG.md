@@ -65,3 +65,4 @@
 2018-06-24 13:58:46 +0000 - Fixed memory leak issue
 2018-06-29 10:27:53 +0000 - Added support for OAuth authentication
 2018-06-29 15:12:20 +0000 - Implemented new UI design
+2018-06-29 13:37:46 +0000 - Fixed issue with database connection pooling
