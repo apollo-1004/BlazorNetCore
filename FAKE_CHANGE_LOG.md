@@ -63,3 +63,4 @@
 2018-06-23 16:52:29 +0000 - Fixed broken integration tests
 2018-06-24 15:18:09 +0000 - Added logging for debugging purposes
 2018-06-24 13:58:46 +0000 - Fixed memory leak issue
+2018-06-29 10:27:53 +0000 - Added support for OAuth authentication
