@@ -68,3 +68,4 @@
 2018-06-29 13:37:46 +0000 - Fixed issue with database connection pooling
 2018-06-30 17:53:39 +0000 - Added support for geolocation
 2018-07-01 10:22:25 +0000 - Implemented audit logging
+2018-07-02 11:06:04 +0000 - Added support for webhooks
