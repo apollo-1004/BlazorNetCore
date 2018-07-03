@@ -73,3 +73,4 @@
 2018-07-02 18:08:49 +0000 - Fixed issue with CSRF protection
 2018-07-02 19:37:51 +0000 - Fixed broken links in documentation
 2018-07-03 13:26:29 +0000 - Fixed memory leak issue
+2018-07-03 12:10:27 +0000 - Fixed issue with file downloads
